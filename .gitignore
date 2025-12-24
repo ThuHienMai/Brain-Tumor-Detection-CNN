@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+
+# Editors
+.vscode/
+
+# Data (local only)
+data/raw/
+data/processed/
+
+# Models and reports (generated)
+models/**
+!models/README.md
+reports/
+
+# Model artifacts
+*.h5
